@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đang chuyển hướng...</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    .loader {
+      width: 50px;
+      height: 50px;
+      border: 5px solid #ddd;
+      border-top-color: #4a90e2;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      margin: 0 auto 15px;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    h2 {
+      color: #333;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    p {
+      color: #666;
+      font-size: 14px;
+    }
+  </style>
+
+  <script>
+    // 👉 LINK VIETQR MBBANK CỦA BẠN
+    const target = "https://img.vietqr.io/image/mbbank-112278798888-compact.png";
+
+    // Tự động redirect
+    window.onload = () => {
+      setTimeout(() => {
+        window.location.href = target;
+      }, 300); // trễ nhẹ 0.3s để hiển thị animation
+    };
+  </script>
+</head>
+<body>
+  <div class="container">
+    <div class="loader"></div>
+    <h2>Đang chuyển hướng…</h2>
+    <p>Vui lòng chờ giây lát</p>
+  </div>
+</body>
+</html>
